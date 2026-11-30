@@ -18,7 +18,6 @@
 #import "XCUIElement+FBIsVisible.h"
 #import "XCTestDriver.h"
 #import "FBLogger.h"
-#import "FBConfiguration.h"
 
 @implementation FBKeyboard
 

@@ -21,7 +21,6 @@
 #import "XCUIElement+FBWebDriverAttributes.h"
 #import "XCUIElementQuery.h"
 #import "FBElementUtils.h"
-#import "FBXCodeCompatibility.h"
 #import "FBXPath.h"
 
 @implementation XCUIElement (FBFind)

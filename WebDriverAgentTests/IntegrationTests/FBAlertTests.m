@@ -9,7 +9,6 @@
 #import <XCTest/XCTest.h>
 
 #import <WebDriverAgentLib/FBAlert.h>
-#import <XCTest/XCTest.h>
 
 #import "FBConfiguration.h"
 #import "FBIntegrationTestCase.h"

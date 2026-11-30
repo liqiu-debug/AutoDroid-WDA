@@ -11,7 +11,6 @@
 #import <WebDriverAgentLib/FBCommandStatus.h>
 #import <WebDriverAgentLib/FBResponsePayload.h>
 #import <WebDriverAgentLib/FBRoute.h>
-#import <WebDriverAgentLib/FBResponsePayload.h>
 
 NS_ASSUME_NONNULL_BEGIN
 
